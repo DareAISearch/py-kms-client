@@ -10,7 +10,10 @@ readme = "README.md"
 license = "ISC"
 license-files = ["LICENSE"]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "cryptography>=51.0.0",
+    "httpx2>=2.17.0",
+]
 
 [project.urls]
 Homepage = "https://github.com/DareAISearch/py-kms-client"
@@ -19,6 +22,7 @@ Repository = "https://github.com/DareAISearch/py-kms-client"
 [project.optional-dependencies]
 dev = [
     "pytest>=9.1.1",
+    "pytest-asyncio>=1.5.0",
     "ruff>=0.16.9",
     "mypy>=2.3.1",
 ]
@@ -28,6 +32,8 @@ packages = ["src/py_kms_client"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 
 [tool.ruff]
 line-length = 110

@@ -4,7 +4,7 @@ Shared Python library for DareAISearch services to encrypt and decrypt client an
 [kms-service](https://github.com/DareAISearch/kms-service). It uses the same stored format as
 [ts-kms-client](https://github.com/DareAISearch/ts-kms-client), so data is readable across languages.
 
-**Status:** not built yet. Design: [docs/DESIGN.md](docs/DESIGN.md).
+**Status:** built. Design: [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Develop
 
