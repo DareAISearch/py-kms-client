@@ -202,7 +202,7 @@ async def test_reads_a_value_written_by_ts_kms_client() -> None:
     key = bytes.fromhex("000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f")
     value = (
         "kms1.A256GCM.client.0190a6b8-7c2d-7e11-8f3a-4b5c6d7e8f90.1.AAECAwQFBgcICQoL."
-        "F3C5drWR4mnsL_zi345YC-ykp3-RCzYKWYeyrIo2Jw3zo0HPu0fPjoE"
+        "F3C5drWR4mnsL_zi345YC-ykp3GIGjIMVALFxnKTduck78qFy7j5kc21p_rU"
     )
     kms = make_client(FakeKms(versions={1: key}))
-    assert await kms.decrypt(value) == "Prompt ranking for Kapiva"
+    assert await kms.decrypt(value) == "Prompt ranking for Example Co"
